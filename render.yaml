@@ -1,0 +1,14 @@
+services:
+  - type: worker
+    name: telegram-feedback-bot
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: CURATOR_CHAT_ID
+        sync: false
+      - key: ALLOWED_CHAT_IDS
+        sync: false

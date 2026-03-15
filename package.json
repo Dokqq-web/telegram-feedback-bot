@@ -1,0 +1,21 @@
+{
+  "name": "telegram-feedback-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for collecting #фидбек messages from study chats and forwarding them to curators.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "feedback",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
